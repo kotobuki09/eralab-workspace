@@ -1,5 +1,7 @@
 # Triển khai ERA Lab Workspace
 
+**Dùng tài khoản Render hiện có:** xem [RENDER.md](RENDER.md) và [`render.yaml`](../../render.yaml) để triển khai ứng dụng cùng PostgreSQL. Các bước Docker Compose bên dưới dành cho máy cá nhân hoặc máy chủ tự quản lý.
+
 Bản khởi đầu dùng **Kaneo 2.50.0 + PostgreSQL 16**, chạy bằng Docker Compose. Mã ERA Lab chuẩn bị workspace, workflow và mẫu công việc qua API; không thay đổi cơ chế đăng nhập hay cơ sở dữ liệu lõi. Lịch và board dùng giao diện Kaneo có sẵn.
 
 ## 1. Chạy trên máy cá nhân hoặc máy chủ

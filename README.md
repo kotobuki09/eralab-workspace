@@ -14,12 +14,20 @@ Repo giữ mã nguồn Kaneo và bổ sung cấu hình, script, mẫu công vi�
 | Lab Operations | Rà soát tuần, hồ sơ công bố, hợp tác, hướng dẫn vận hành |
 | Khởi tạo | 9 dự án không công khai, 24 việc mẫu, 4 workflow, trường dữ liệu chuyên biệt |
 | Lịch viết | Sinh 9 mốc lùi từ deadline do người dùng chọn; xuất JSON/ICS và nhập vào Kaneo |
-| Triển khai | Docker Compose ghim Kaneo 2.50.0, PostgreSQL, secret riêng, hướng dẫn domain/backup |
+| Triển khai | Render Blueprint hoặc Docker Compose, ghim Kaneo 2.50.0 + PostgreSQL, secret riêng |
 | Bàn giao phát triển | Ngữ cảnh ERA Lab có nguồn, brief cho coding agent, roadmap và nghiệm thu |
 
 Các chương trình được đối chiếu từ [eralab.si/projects](https://eralab.si/projects) ngày **30/11/2026**. Cấu trúc workspace và việc “Mẫu:” là đề xuất, không phải báo cáo tiến độ. Chưa gán người, deadline hay lịch thực khi khởi tạo.
 
-## Chạy nhanh
+## Triển khai trên Render
+
+Với tài khoản Render đang có số dư, dùng [`render.yaml`](render.yaml) để chạy ứng dụng và PostgreSQL cùng một nơi. Cấu hình thử từ **13,30 USD/tháng** trước thuế/phí vượt hạn mức; RAM 512 MB chưa được kiểm chứng trên instance thật. Credit được áp dụng theo điều kiện tài khoản, không đồng nghĩa miễn phí lâu dài.
+
+[Mở cấu hình triển khai trên Render](https://render.com/deploy?repo=https://github.com/kotobuki09/eralab-workspace) · [Hướng dẫn, chi phí và khởi tạo ERA Lab](eralab/docs/RENDER.md)
+
+Repo chưa tạo dịch vụ trả phí. Kiểm tra tài nguyên đang có, số dư và màn hình chi phí trước khi chọn triển khai trên Render.
+
+## Chạy nhanh trên máy cá nhân hoặc máy chủ
 
 Cần Docker với Compose V2 và Node.js 24. Từ thư mục gốc repo:
 

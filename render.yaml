@@ -1,0 +1,57 @@
+# Paid Render pilot: approximately USD 13.30/month before tax and overages.
+# Review eralab/docs/RENDER.md and the Render cost preview before applying.
+# yaml-language-server: $schema=https://render.com/schema/render.yaml.json
+previews:
+  generation: "off"
+
+services:
+  - type: web
+    name: eralab-workspace
+    runtime: image
+    image:
+      url: ghcr.io/usekaneo/kaneo:2.50.0
+    region: singapore
+    plan: 0.5c-512mb
+    numInstances: 1
+    healthCheckPath: /api/health
+    envVars:
+      # The bundled image exposes nginx on 5173; its API stays on 1337.
+      - key: PORT
+        value: "5173"
+      - key: KANEO_CLIENT_URL
+        fromService:
+          type: web
+          name: eralab-workspace
+          envVarKey: RENDER_EXTERNAL_URL
+      - key: DATABASE_URL
+        fromDatabase:
+          name: eralab-postgres
+          property: connectionString
+      - key: DATABASE_POOL_MAX
+        value: "5"
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: NOTIFICATION_SECRET_ENCRYPTION_KEY
+        generateValue: true
+      - key: TZ
+        value: Asia/Ho_Chi_Minh
+      - key: DISABLE_REGISTRATION
+        value: "true"
+      - key: DISABLE_GUEST_ACCESS
+        value: "true"
+      - key: DISABLE_WORKSPACE_CREATION
+        value: "true"
+      - key: DISABLE_EMAIL_OTP_SIGN_IN
+        value: "true"
+
+databases:
+  - name: eralab-postgres
+    region: singapore
+    plan: 0.1c-256mb
+    postgresMajorVersion: "16"
+    databaseName: eralab
+    user: eralab
+    diskSizeGB: 1
+    storageAutoscalingEnabled: false
+    # App-to-database traffic uses Render's private network.
+    ipAllowList: []
