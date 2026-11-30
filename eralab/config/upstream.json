@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/usekaneo/kaneo",
+  "sourceBranch": "main",
+  "sourceCommit": "8f71e6468b6499f80f7aa07fce31df70b75a2e79",
+  "sourceSnapshotDate": "2026-11-30",
+  "deploymentRelease": "v2.50.0",
+  "deploymentCommit": "9424083b60ad08b39d31f105ffb8264e048fe4b9",
+  "deploymentImage": "ghcr.io/usekaneo/kaneo:2.50.0",
+  "license": "MIT",
+  "note": "Source main and the pinned stable deployment release are different snapshots. ERA Lab bootstrap/import endpoints were inspected against both; deployment has not been run in this build environment."
+}

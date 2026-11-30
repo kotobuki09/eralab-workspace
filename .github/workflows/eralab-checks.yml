@@ -1,0 +1,33 @@
+name: ERA Lab checks
+
+on:
+  push:
+    paths:
+      - "eralab/**"
+      - ".github/workflows/eralab-checks.yml"
+  pull_request:
+    paths:
+      - "eralab/**"
+      - ".github/workflows/eralab-checks.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Test ERA Lab scripts
+        run: node --test eralab/scripts/*.test.mjs
+      - name: Validate initial workspace offline
+        run: node eralab/scripts/bootstrap.mjs
+      - name: Validate Compose without exposing secrets
+        working-directory: eralab
+        run: |
+          node scripts/setup.mjs
+          docker compose config --quiet

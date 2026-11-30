@@ -1,3 +1,7 @@
+# ERA Lab downstream
+
+This repository adds an ERA Lab research workspace to Kaneo. Start with `eralab/AGENT_BRIEF.md` and `eralab/docs/CONTEXT.md`. ERA Lab configuration, scripts and templates live under `eralab/`; the original Kaneo product guide follows below. Public program facts and proposed tasks are separate. Keep the upstream license and use existing Kaneo APIs and extension points.
+
 # Kaneo
 
 Kaneo is a fast, simple, self-hosted project manager. The Hono API owns domain behavior and authorization; the React app uses its typed client. PostgreSQL stores durable state, events and WebSockets keep clients current, and Redis is optional for delivery across API instances.

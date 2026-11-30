@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "workspace": {
+    "name": "ERA Lab",
+    "slug": "eralab",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "website": "https://eralab.si/",
+    "description": "Không gian quản lý nghiên cứu, dự án, bài báo và lịch viết của ERA Lab — Emerging & Responsible Agentic Systems."
+  },
+  "sourceSnapshot": {
+    "retrievedAt": "2026-11-30",
+    "urls": [
+      "https://eralab.si/projects",
+      "https://eralab.si/publications",
+      "https://eralab.si/people"
+    ],
+    "note": "Chương trình và mô tả lấy từ nguồn công khai. Workflow, việc mẫu và cấu trúc workspace là đề xuất triển khai, không phải báo cáo tiến độ thực."
+  },
+  "workflows": {
+    "research": {
+      "name": "Research & delivery",
+      "columns": [
+        {
+          "key": "backlog",
+          "name": "Backlog",
+          "color": "#64748b",
+          "isFinal": false
+        },
+        {
+          "key": "planned",
+          "name": "Planned",
+          "color": "#a16207",
+          "isFinal": false
+        },
+        {
+          "key": "in-progress",
+          "name": "In progress",
+          "color": "#2563eb",
+          "isFinal": false
+        },
+        {
+          "key": "review",
+          "name": "Review",
+          "color": "#7c3aed",
+          "isFinal": false
+        },
+        {
+          "key": "done",
+          "name": "Done",
+          "color": "#15803d",
+          "isFinal": true
+        }
+      ]
+    },
+    "publications": {
+      "name": "Publication pipeline",
+      "columns": [
+        {
+          "key": "idea",
+          "name": "Idea",
+          "color": "#64748b",
+          "isFinal": false
+        },
+        {
+          "key": "research",
+          "name": "Research",
+          "color": "#a16207",
+          "isFinal": false
+        },
+        {
+          "key": "drafting",
+          "name": "Drafting",
+          "color": "#2563eb",
+          "isFinal": false
+        },
+        {
+          "key": "internal-review",
+          "name": "Internal review",
+          "color": "#7c3aed",
+          "isFinal": false
+        },
+        {
+          "key": "ready-to-submit",
+          "name": "Ready to submit",
+          "color": "#0891b2",
+          "isFinal": false
+        },
+        {
+          "key": "submitted",
+          "name": "Submitted",
+          "color": "#0369a1",
+          "isFinal": false
+        },
+        {
+          "key": "revision",
+          "name": "Revision",
+          "color": "#c2410c",
+          "isFinal": false
+        },
+        {
+          "key": "accepted",
+          "name": "Accepted",
+          "color": "#15803d",
+          "isFinal": false
+        },
+        {
+          "key": "published",
+          "name": "Published",
+          "color": "#166534",
+          "isFinal": true
+        }
+      ]
+    },
+    "writing": {
+      "name": "Writing & communications",
+      "columns": [
+        {
+          "key": "backlog",
+          "name": "Backlog",
+          "color": "#64748b",
+          "isFinal": false
+        },
+        {
+          "key": "planned",
+          "name": "Planned",
+          "color": "#a16207",
+          "isFinal": false
+        },
+        {
+          "key": "drafting",
+          "name": "Drafting",
+          "color": "#2563eb",
+          "isFinal": false
+        },
+        {
+          "key": "review",
+          "name": "Review",
+          "color": "#7c3aed",
+          "isFinal": false
+        },
+        {
+          "key": "ready",
+          "name": "Ready",
+          "color": "#0891b2",
+          "isFinal": false
+        },
+        {
+          "key": "done",
+          "name": "Done",
+          "color": "#15803d",
+          "isFinal": true
+        }
+      ]
+    },
+    "operations": {
+      "name": "Lab operations",
+      "columns": [
+        {
+          "key": "backlog",
+          "name": "Backlog",
+          "color": "#64748b",
+          "isFinal": false
+        },
+        {
+          "key": "planned",
+          "name": "Planned",
+          "color": "#a16207",
+          "isFinal": false
+        },
+        {
+          "key": "in-progress",
+          "name": "In progress",
+          "color": "#2563eb",
+          "isFinal": false
+        },
+        {
+          "key": "review",
+          "name": "Review",
+          "color": "#7c3aed",
+          "isFinal": false
+        },
+        {
+          "key": "done",
+          "name": "Done",
+          "color": "#15803d",
+          "isFinal": true
+        }
+      ]
+    }
+  },
+  "customFields": [
+    {
+      "key": "program",
+      "name": "Program",
+      "type": "dropdown",
+      "required": false,
+      "options": [
+        "AIMed",
+        "ActantOS",
+        "ActantBot",
+        "ScienzaOS",
+        "Agent Platform",
+        "AgenticOCR",
+        "Cross-program",
+        "Lab-wide"
+      ]
+    },
+    {
+      "key": "work-type",
+      "name": "Work type",
+      "type": "dropdown",
+      "required": false,
+      "options": [
+        "research",
+        "experiment",
+        "literature-review",
+        "paper",
+        "writing",
+        "engineering",
+        "dataset",
+        "proposal",
+        "communication",
+        "operations"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "key": "aimed",
+      "slug": "AIM",
+      "name": "AIMed",
+      "icon": "HeartPulse",
+      "description": "AI cho y tế và y học cổ truyền Việt Nam.\nWebsite: https://aimedvn.net\nNguồn công khai: https://eralab.si/projects/aimed\nTrạng thái công bố tại nguồn (30/11/2026): Public platform — live. Đây không phải trạng thái tiến độ nội bộ.",
+      "workflow": "research",
+      "visibility": "private",
+      "source": {
+        "url": "https://eralab.si/projects/aimed",
+        "website": "https://aimedvn.net",
+        "retrievedAt": "2026-11-30",
+        "publishedStatus": "Public platform — live"
+      },
+      "tasks": [
+        {
+          "key": "recognition-evaluation",
+          "title": "Mẫu: Xây dựng kế hoạch đánh giá nhận diện cây thuốc",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nĐề xuất bộ dữ liệu, phạm vi loài, tập kiểm tra độc lập, thước đo và cách ghi nhận sai sót; liên kết nguồn và giới hạn đánh giá. Không ghi kết quả trước khi thực nghiệm.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/experiment.md",
+          "labels": [
+            "template",
+            "proposed",
+            "experiment",
+            "aimed"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "reference-maintenance",
+          "title": "Mẫu: Rà soát nguồn và quy trình cập nhật tri thức dược liệu",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nLập danh mục nguồn, kiểm tra bản quyền và ngày cập nhật; đề xuất quy trình chuyên gia duyệt sửa đổi. Ghi rõ nội dung còn thiếu bằng chứng.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "research",
+            "aimed"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "actantos",
+      "slug": "ACT",
+      "name": "ActantOS",
+      "icon": "ShieldCheck",
+      "description": "An toàn và kiểm chứng hành động của hệ đa tác tử.\nWebsite: https://actantos.com\nNguồn công khai: https://eralab.si/projects/actantos\nTrạng thái công bố tại nguồn (30/11/2026): v1.2.0 Quiet Open-Core — shipped, self-hosted. Đây không phải trạng thái tiến độ nội bộ.",
+      "workflow": "research",
+      "visibility": "private",
+      "source": {
+        "url": "https://eralab.si/projects/actantos",
+        "website": "https://actantos.com",
+        "retrievedAt": "2026-11-30",
+        "publishedStatus": "v1.2.0 Quiet Open-Core — shipped, self-hosted"
+      },
+      "tasks": [
+        {
+          "key": "coordination-protocol",
+          "title": "Mẫu: Thiết kế thí nghiệm cho các giả thuyết C1/C2/C3",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nXác định mô hình lỗi, điều kiện tranh chấp, bản sao, crash, recovery và partition; phân biệt attempted, accepted, committed, observed và unknown. Các thuộc tính này là mục tiêu nghiên cứu, chưa phải kết quả đã chứng minh.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/experiment.md",
+          "labels": [
+            "template",
+            "proposed",
+            "experiment",
+            "actantos"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "reproducibility",
+          "title": "Mẫu: Chuẩn bị gói tái lập thực nghiệm an toàn tác tử",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn phiên bản mã, cấu hình, kịch bản và định dạng log; đặt tiêu chí tái lập và liên kết tới bản thảo dự kiến.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "research",
+            "actantos"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "actantbot",
+      "slug": "BOT",
+      "name": "ActantBot",
+      "icon": "Bot",
+      "description": "Các bot hỗ trợ nhân viên trên nền tảng ActantOS.\nWebsite: https://actantos.com/platform/workdesk\nNguồn công khai: https://eralab.si/projects/actantbot\nTrạng thái công bố tại nguồn (30/11/2026): WorkDesk — shipped with ActantOS. Đây không phải trạng thái tiến độ nội bộ.",
+      "workflow": "research",
+      "visibility": "private",
+      "source": {
+        "url": "https://eralab.si/projects/actantbot",
+        "website": "https://actantos.com/platform/workdesk",
+        "retrievedAt": "2026-11-30",
+        "publishedStatus": "WorkDesk — shipped with ActantOS"
+      },
+      "tasks": [
+        {
+          "key": "workflow-evaluation",
+          "title": "Mẫu: Thiết kế đánh giá luồng hỗ trợ WorkDesk",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn tình huống hỗ trợ và runbook; đề xuất tiêu chí hoàn thành, chuyển giao cho người và bằng chứng xác nhận tác vụ. Dùng dữ liệu thử nghiệm phù hợp.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/experiment.md",
+          "labels": [
+            "template",
+            "proposed",
+            "experiment",
+            "actantbot"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "runbook-review",
+          "title": "Mẫu: Rà soát runbook và điểm cần người phê duyệt",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nLiệt kê các bước, quyền cần có, trường hợp lỗi và bằng chứng đầu ra; liên kết phiên bản runbook và người duyệt sau khi phân công.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "engineering",
+            "actantbot"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "scienzaos",
+      "slug": "SCI",
+      "name": "ScienzaOS",
+      "icon": "GraduationCap",
+      "description": "Hạ tầng nghiên cứu, giảng dạy và hợp tác học thuật.\nWebsite: https://scienzaos.com\nNguồn công khai: https://eralab.si/projects/scienzaos\nTrạng thái công bố tại nguồn (30/11/2026): Pre-launch — access by request. Đây không phải trạng thái tiến độ nội bộ.",
+      "workflow": "research",
+      "visibility": "private",
+      "source": {
+        "url": "https://eralab.si/projects/scienzaos",
+        "website": "https://scienzaos.com",
+        "retrievedAt": "2026-11-30",
+        "publishedStatus": "Pre-launch — access by request"
+      },
+      "tasks": [
+        {
+          "key": "evidence-evaluation",
+          "title": "Mẫu: Thiết kế đánh giá truy vết bằng chứng trong nghiên cứu",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nXác định bài toán, nguồn, phát biểu cần kiểm chứng và cách chấm; tách chất lượng bản thảo khỏi khả năng kiểm tra trích dẫn.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/experiment.md",
+          "labels": [
+            "template",
+            "proposed",
+            "experiment",
+            "scienzaos"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "research-teaching-pilot",
+          "title": "Mẫu: Xác định phạm vi thử nghiệm quy trình nghiên cứu và giảng dạy",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn một quy trình nhỏ, đầu vào và đầu ra có thể kiểm tra; mô tả bước người duyệt. Ghi tích hợp tổ chức là việc tương lai khi chưa có xác nhận triển khai.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "research",
+            "scienzaos"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "agent-platform",
+      "slug": "AGP",
+      "name": "Agent Platform",
+      "icon": "Workflow",
+      "description": "Tác tử có quyền hạn rõ ràng, phê duyệt và hồ sơ hành động.\nWebsite: https://agp-ui-pi.vercel.app\nNguồn công khai: https://eralab.si/projects/agent-platform\nTrạng thái công bố tại nguồn (30/11/2026): In development. Đây không phải trạng thái tiến độ nội bộ.",
+      "workflow": "research",
+      "visibility": "private",
+      "source": {
+        "url": "https://eralab.si/projects/agent-platform",
+        "website": "https://agp-ui-pi.vercel.app",
+        "retrievedAt": "2026-11-30",
+        "publishedStatus": "In development"
+      },
+      "tasks": [
+        {
+          "key": "permissions-evaluation",
+          "title": "Mẫu: Thiết kế kiểm tra phạm vi quyền và phê duyệt",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nMô tả quyền tối thiểu theo nhiệm vụ, các tình huống cho phép/từ chối/chờ duyệt và dữ liệu kiểm tra; ghi đầu ra dự kiến trước khi chạy.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/experiment.md",
+          "labels": [
+            "template",
+            "proposed",
+            "experiment",
+            "agent-platform"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "evidence-page",
+          "title": "Mẫu: Lập cấu trúc hồ sơ bằng chứng của nền tảng",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nLiên kết đặc tả, thử nghiệm và bản phát hành; phân biệt mục tiêu kỹ thuật với kết quả đo được, ghi rõ nội dung chưa xác nhận.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "engineering",
+            "agent-platform"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "agentic-ocr",
+      "slug": "OCR",
+      "name": "AgenticOCR",
+      "icon": "ScanText",
+      "description": "Trích xuất dữ liệu tài liệu với đối chiếu nguồn và người rà soát.\nWebsite: https://agentic-ocr-staging.nguyennhan-agenticocr.workers.dev\nNguồn công khai: https://eralab.si/projects/agentic-ocr\nTrạng thái công bố tại nguồn (30/11/2026): Staging showcase — live. Đây không phải trạng thái tiến độ nội bộ.",
+      "workflow": "research",
+      "visibility": "private",
+      "source": {
+        "url": "https://eralab.si/projects/agentic-ocr",
+        "website": "https://agentic-ocr-staging.nguyennhan-agenticocr.workers.dev",
+        "retrievedAt": "2026-11-30",
+        "publishedStatus": "Staging showcase — live"
+      },
+      "tasks": [
+        {
+          "key": "extraction-evaluation",
+          "title": "Mẫu: Thiết kế bộ đánh giá trích xuất dữ liệu tài liệu",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn loại tài liệu, quyền sử dụng, mẫu chuẩn và thước đo theo trường; đo riêng lỗi trích xuất và công sức người sửa.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/experiment.md",
+          "labels": [
+            "template",
+            "proposed",
+            "experiment",
+            "agentic-ocr"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "review-export",
+          "title": "Mẫu: Kiểm tra luồng đối chiếu nguồn, sửa và xuất dữ liệu",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nXác định tiêu chí dữ liệu xuất JSON/Excel/HTML; bảo toàn liên kết trang nguồn, thay đổi được duyệt và các trường chưa chắc chắn.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "engineering",
+            "agentic-ocr"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "publications",
+      "slug": "PUB",
+      "name": "Publications",
+      "icon": "BookOpen",
+      "description": "Bản thảo khoa học của ERA Lab: ý tưởng, nghiên cứu, viết, duyệt, nộp, sửa, chấp nhận và xuất bản. Mỗi bản thảo là một hồ sơ; liên kết công việc thực nghiệm ở dự án liên quan.",
+      "workflow": "publications",
+      "visibility": "private",
+      "customFields": [
+        {
+          "key": "target-venue",
+          "name": "Target venue",
+          "type": "text",
+          "required": false
+        },
+        {
+          "key": "venue-deadline",
+          "name": "Venue deadline",
+          "type": "date",
+          "required": false
+        },
+        {
+          "key": "deadline-source",
+          "name": "Deadline source URL",
+          "type": "text",
+          "required": false
+        },
+        {
+          "key": "deadline-timezone",
+          "name": "Deadline timezone / original wording",
+          "type": "text",
+          "required": false
+        },
+        {
+          "key": "manuscript-url",
+          "name": "Manuscript URL",
+          "type": "text",
+          "required": false
+        },
+        {
+          "key": "doi",
+          "name": "DOI / publication URL",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "tasks": [
+        {
+          "key": "empirical-paper",
+          "title": "Mẫu: Hồ sơ bài báo thực nghiệm",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nĐiền câu hỏi nghiên cứu, đóng góp dự kiến, chương trình liên quan, dữ liệu, baseline, phép đo, bản thảo và nơi nộp. Chỉ chuyển sang Submitted khi có xác nhận nộp.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/paper.md",
+          "labels": [
+            "template",
+            "proposed",
+            "paper"
+          ],
+          "priority": "no-priority",
+          "status": "idea",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "software-paper",
+          "title": "Mẫu: Hồ sơ bài báo công cụ hoặc hệ thống",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nMô tả vấn đề, người dùng, kiến trúc, khác biệt với công cụ có sẵn, khả năng tái lập và bằng chứng đánh giá. Không coi demo chạy được là kết quả nghiên cứu đầy đủ.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/paper.md",
+          "labels": [
+            "template",
+            "proposed",
+            "paper"
+          ],
+          "priority": "no-priority",
+          "status": "idea",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "review-paper",
+          "title": "Mẫu: Hồ sơ bài tổng quan có phương pháp",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nLập câu hỏi tổng quan, phạm vi tìm kiếm, tiêu chí chọn/loại, bảng trích xuất và cách tổng hợp; ghi nguồn cho mỗi nhận định.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/paper.md",
+          "labels": [
+            "template",
+            "proposed",
+            "paper"
+          ],
+          "priority": "no-priority",
+          "status": "idea",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "reviewer-response",
+          "title": "Mẫu: Chuẩn bị phản hồi phản biện",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nKhi có quyết định phản biện, dùng mẫu để liên kết từng ý kiến với sửa đổi, vị trí trong bản thảo và bằng chứng; tạo deadline sửa bài từ thư quyết định. Hiện chưa có phản biện hay hạn nộp.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/reviewer-response.md",
+          "labels": [
+            "template",
+            "proposed",
+            "paper"
+          ],
+          "priority": "no-priority",
+          "status": "idea",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "writing-communications",
+      "slug": "WRITE",
+      "name": "Writing & Communications",
+      "icon": "PenLine",
+      "description": "Lịch viết, đọc chéo và truyền thông. Phiên viết liên kết bản thảo ở Publications; bài website/LinkedIn có nguồn và trạng thái duyệt riêng. Chưa tạo lịch lặp hoặc lịch đăng tự động.",
+      "workflow": "writing",
+      "visibility": "private",
+      "customFields": [
+        {
+          "key": "related-paper",
+          "name": "Related paper / task URL",
+          "type": "text",
+          "required": false
+        },
+        {
+          "key": "channel",
+          "name": "Channel",
+          "type": "dropdown",
+          "required": false,
+          "options": [
+            "Manuscript",
+            "Lab website",
+            "LinkedIn",
+            "X",
+            "Newsletter",
+            "Other"
+          ]
+        },
+        {
+          "key": "source-url",
+          "name": "Source URL",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "tasks": [
+        {
+          "key": "writing-session",
+          "title": "Mẫu: Phiên viết tập trung",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn một bản thảo, một mục nhỏ và đầu ra cụ thể; sau đó đặt giờ bắt đầu/kết thúc theo Asia/Ho_Chi_Minh. Hiện chưa đặt lịch hoặc bật lặp.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/writing-session.md",
+          "labels": [
+            "template",
+            "proposed",
+            "writing"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "peer-review-session",
+          "title": "Mẫu: Phiên đọc chéo bản thảo",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nLiên kết phiên bản cần đọc và câu hỏi nhờ góp ý; chỉ xếp lịch khi người viết và người đọc đã chọn thời gian. Ghi góp ý vào hồ sơ bản thảo.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/writing-session.md",
+          "labels": [
+            "template",
+            "proposed",
+            "writing"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "project-update",
+          "title": "Mẫu: Bài cập nhật dự án cho website ERA Lab",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn thay đổi đã kiểm tra, nguồn liên quan và đối tượng đọc; ghi rõ điều đã có, điều đang nghiên cứu và bước tiếp theo. Duyệt bản nháp trước khi đăng.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/communication.md",
+          "labels": [
+            "template",
+            "proposed",
+            "communication"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "research-post",
+          "title": "Mẫu: Bài chia sẻ nghiên cứu hoặc kết quả trên LinkedIn",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn một nguồn gốc, viết phát hiện và ý nghĩa trong phạm vi bằng chứng; nối tới dự án hoặc bài báo phù hợp. Bản mẫu này không gửi hoặc đăng nội dung.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/communication.md",
+          "labels": [
+            "template",
+            "proposed",
+            "communication"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    },
+    {
+      "key": "lab-operations",
+      "slug": "OPS",
+      "name": "Lab Operations",
+      "icon": "Settings",
+      "description": "Điều phối Lab: rà soát tuần, dữ liệu thư mục, đề xuất hợp tác và vận hành hạ tầng. Dùng người phụ trách và deadline thực sau khi nhóm thống nhất.",
+      "workflow": "operations",
+      "visibility": "private",
+      "tasks": [
+        {
+          "key": "weekly-review",
+          "title": "Mẫu: Rà soát tiến độ Lab trong tuần",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nXem việc đang chạy, việc bị chặn, mốc sắp tới và quyết định cần đưa ra; cập nhật bằng liên kết công việc, không dùng tỷ lệ tiến độ tự ước lượng. Chưa lên lịch họp định kỳ.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/weekly-review.md",
+          "labels": [
+            "template",
+            "proposed",
+            "operations"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "publication-metadata",
+          "title": "Mẫu: Rà soát dữ liệu công bố khoa học",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nĐối chiếu danh mục https://eralab.si/publications với nguồn gốc; bổ sung DOI, nơi xuất bản, ngày và trạng thái khi có bằng chứng. Không biến các công bố cũ thành bản thảo mới.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "operations"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "proposal-collaboration",
+          "title": "Mẫu: Chuẩn bị đề xuất nghiên cứu hoặc hợp tác",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nGhi đối tác hoặc lời mời cụ thể, độ phù hợp, mục tiêu, đầu ra, nguồn deadline và hồ sơ cần có. Hiện chưa chọn đối tác, nguồn tài trợ hoặc hạn nộp.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "proposal"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        },
+        {
+          "key": "deployment-backup",
+          "title": "Mẫu: Xác nhận triển khai, sao lưu và phục hồi workspace",
+          "description": "Đề xuất để nhóm điều chỉnh; chưa phải công việc đã được xác nhận hoặc lên lịch.\n\nChọn người vận hành; ghi vị trí triển khai, phiên bản, lịch sao lưu và một lần thử phục hồi với dữ liệu thử. Không ghi mật khẩu hoặc khóa API vào công việc.\n\nTiêu chí hoàn thành: lưu đầu ra có thể kiểm tra, liên kết bằng chứng và ghi rõ giới hạn.\nNgười phụ trách và ngày thực hiện: chưa xác định.",
+          "template": "eralab/templates/research-task.md",
+          "labels": [
+            "template",
+            "proposed",
+            "operations"
+          ],
+          "priority": "no-priority",
+          "status": "backlog",
+          "assignee": null,
+          "startDate": null,
+          "dueDate": null
+        }
+      ]
+    }
+  ],
+  "schedules": [],
+  "members": []
+}

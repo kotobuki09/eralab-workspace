@@ -12,3 +12,7 @@
 .env.*
 !apps/web/.env.production
 *.log
+eralab/silo.env
+eralab/.env
+eralab/backups
+eralab/generated

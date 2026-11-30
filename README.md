@@ -1,84 +1,100 @@
-<p align="center">
-  <a href="https://kaneo.app">
-    <img src="https://assets.kaneo.app/logo-text.png" alt="Kaneo's logo" width="450" />
-  </a>
-</p>
+# ERA Lab Workspace
 
-<div align="center">
+Quản lý dự án, nghiên cứu, bản thảo và lịch viết cho **ERA Lab — Emerging & Responsible Agentic Systems**, dựa trên [Kaneo](https://github.com/usekaneo/kaneo).
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/usekaneo/kaneo/ci.yml?branch=main)](https://github.com/usekaneo/kaneo/actions)
-[![AI Policy: Human Voice](https://img.shields.io/badge/AI_Policy-Human_Voice-blue?logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0Ij4KICA8c3R5bGU%2BCiAgICAuaWNvbiB7CiAgICAgIGZpbGw6IG5vbmU7CiAgICAgIHN0cm9rZTogIzAwMDAwMDsKICAgICAgc3Ryb2tlLXdpZHRoOiAyLjI1OwogICAgICBzdHJva2UtbGluZWNhcDogcm91bmQ7CiAgICAgIHN0cm9rZS1saW5lam9pbjogcm91bmQ7CiAgICB9CiAgICBAbWVkaWEgKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKSB7CiAgICAgIC5pY29uIHsgc3Ryb2tlOiAjZmZmZmZmOyB9CiAgICB9CiAgPC9zdHlsZT4KICA8cGF0aCBjbGFzcz0iaWNvbiIgZD0iTTE5LjQxNCAxNC40MTRDMjEgMTIuODI4IDIyIDExLjUgMjIgOS41YTUuNSA1LjUgMCAwIDAtOS41OTEtMy42NzYuNi42IDAgMCAxLS44MTguMDAxQTUuNSA1LjUgMCAwIDAgMiA5LjVjMCAyLjMgMS41IDQgMyA1LjVsNS41MzUgNS4zNjJhMiAyIDAgMCAwIDIuODc5LjA1MiAyLjEyIDIuMTIgMCAwIDAtLjAwNC0zIDIuMTI0IDIuMTI0IDAgMSAwIDMtMyAyLjEyNCAyLjEyNCAwIDAgMCAzLjAwNCAwIDIgMiAwIDAgMCAwLTIuODI4bC0xLjg4MS0xLjg4MmEyLjQxIDIuNDEgMCAwIDAtMy40MDkgMGwtMS43MSAxLjcxYTIgMiAwIDAgMS0yLjgyOCAwIDIgMiAwIDAgMSAwLTIuODI4bDIuODIzLTIuNzYyIi8%2BCjwvc3ZnPgo%3D)](https://github.com/usekaneo/kaneo/blob/main/AI_POLICY.md)
-[![Discord](https://img.shields.io/discord/1326250681530843178?color=7389D8&label=&logo=discord&logoColor=ffffff)](https://discord.gg/rU4tSyhXXU)
-[![Sponsors](https://img.shields.io/github/sponsors/andrejsshell)](https://github.com/sponsors/andrejsshell)
-</div>
+Repo giữ mã nguồn Kaneo và bổ sung cấu hình, script, mẫu công việc, tài liệu riêng trong [`eralab/`](eralab/). Bắt đầu bằng Docker và API có sẵn, rồi mở rộng giao diện theo nhu cầu thực. README gốc: [README.kaneo.md](README.kaneo.md). Giấy phép MIT gốc được giữ nguyên.
 
-<div align="center">
-  <h3>
-    <a href="https://cloud.kaneo.app">Cloud</a>
-    <span> | </span>
-    <a href="https://kaneo.app/docs/core/installation">Installation</a>
-    <span> | </span>
-    <a href="https://kaneo.app">Website</a>
-    <span> | </span>
-    <a href="https://discord.gg/rU4tSyhXXU">Discord</a>
-  </h3>
-</div>
+## Có gì trong bản này?
 
-<p align="center">
-  Project management that doesn't become the project.
-</p>
+| Phần | Đã có |
+| --- | --- |
+| Sáu chương trình | AIMed, ActantOS, ActantBot, ScienzaOS, Agent Platform, AgenticOCR |
+| Publications | Pipeline bản thảo từ Idea đến Published; tách Submitted, Revision, Accepted |
+| Writing & Communications | Công việc viết bài, đọc chéo, cập nhật website và truyền thông |
+| Lab Operations | Rà soát tuần, hồ sơ công bố, hợp tác, hướng dẫn vận hành |
+| Khởi tạo | 9 dự án không công khai, 24 việc mẫu, 4 workflow, trường dữ liệu chuyên biệt |
+| Lịch viết | Sinh 9 mốc lùi từ deadline do người dùng chọn; xuất JSON/ICS và nhập vào Kaneo |
+| Triển khai | Docker Compose ghim Kaneo 2.50.0, PostgreSQL, secret riêng, hướng dẫn domain/backup |
+| Bàn giao phát triển | Ngữ cảnh ERA Lab có nguồn, brief cho coding agent, roadmap và nghiệm thu |
 
-<p align="center">
-  <img src="screenshots/readme@1x.png" srcset="screenshots/readme@1x.png 1x, screenshots/readme.png 2x" alt="Kaneo project board with the Kaneo logo and tagline" />
-</p>
+Các chương trình được đối chiếu từ [eralab.si/projects](https://eralab.si/projects) ngày **30/11/2026**. Cấu trúc workspace và việc “Mẫu:” là đề xuất, không phải báo cáo tiến độ. Chưa gán người, deadline hay lịch thực khi khởi tạo.
 
-## Built for your team's work
+## Chạy nhanh
 
-- **See work your way:** Board, List, Calendar, and Gantt views, plus a backlog, filters, and search.
-- **Keep task context together:** descriptions, attachments, subtasks, dependencies, labels, comments, and time tracking.
-- **Work with your team:** shared workspaces, invitations, custom roles, live updates, and public project views.
-- **Shape your workflow:** custom columns and fields, with rules that move tasks when repository activity changes.
-- **Stay informed:** in-app notifications, email, ntfy, Gotify, and personal webhooks.
-- **Connect other tools:** GitHub and Gitea, chat integrations, project webhooks, a [REST API](https://kaneo.app/docs/api-reference/introduction), a [command-line client](https://kaneo.app/docs/cli), and [MCP](https://kaneo.app/docs/core/integrations/mcp) for AI assistants.
+Cần Docker với Compose V2 và Node.js 24. Từ thư mục gốc repo:
 
-## Installation
+```bash
+cd eralab
+node scripts/setup.mjs
+docker compose config --quiet
+docker compose up -d
+```
 
-- **Cloud:** [Get started with Kaneo Cloud](https://cloud.kaneo.app).
-- **Self-hosted:** Follow the [installation guide](https://kaneo.app/docs/core/installation).
+Mở **http://localhost:5173**, tạo tài khoản quản trị đầu tiên và workspace ERA Lab. Vào **Settings → Account → API Keys** để lấy key cho bước khởi tạo. Hướng dẫn đầy đủ: [DEPLOYMENT.md](eralab/docs/DEPLOYMENT.md).
 
-## Contributing
+Xem cấu trúc dự kiến mà không cần server, chạy từ root repo:
 
-Code, translations, documentation, and bug reports are welcome. Start with the [contributing guide](CONTRIBUTING.md) and [local development setup](ENVIRONMENT_SETUP.md). Pay particular attention to [contribution eligibility](https://github.com/usekaneo/kaneo/blob/main/CONTRIBUTING.md#contribution-eligibility).
+```bash
+node eralab/scripts/bootstrap.mjs
+```
 
-Join us on [Discord](https://discord.gg/rU4tSyhXXU), report bugs in [GitHub Issues](https://github.com/usekaneo/kaneo/issues), or submit and vote on feature requests at [Kaneo Feedback](https://feedback.kaneo.app).
+Sau khi đặt `KANEO_API_URL`, `KANEO_API_KEY`, `KANEO_WORKSPACE_ID` theo hướng dẫn:
 
-## Sponsors
+```bash
+node eralab/scripts/bootstrap.mjs --apply
+```
 
-Kaneo is open source. If you find it useful, consider [sponsoring the project](https://github.com/sponsors/andrejsshell) to help support ongoing development.
+Bootstrap nhận diện dữ liệu đã tạo để tiếp tục nếu bị gián đoạn. Khi một dự án đã khởi tạo xong, chạy lại giữ nguyên thay đổi của người dùng. Chỉnh JSON về sau không tự đồng bộ vào board đang dùng.
 
-### Partners
+## Tạo lịch cho một bài báo
 
-<p>
-  <img src="apps/site/public/images/blacksmith-powered.png" alt="CI powered by Blacksmith" width="368" />
-</p>
+Ví dụ dùng **mốc nội bộ minh họa**, không phải deadline hội nghị thật:
 
-This project is tested with BrowserStack.
+```bash
+node eralab/scripts/plan-paper.mjs \
+  --key actantos-evaluation \
+  --title "Đánh giá cơ chế phê duyệt của ActantOS" \
+  --program ActantOS \
+  --deadline "2027-03-31T23:59:00+07:00" \
+  --deadline-kind internal \
+  --output eralab/generated/actantos-evaluation
+```
 
-### Community sponsors
+Kết quả là JSON để xem/sửa và ICS để nhập lịch cá nhân. Lịch gồm đề cương, bằng chứng, phương pháp/kết quả, bản nháp, phản biện nội bộ, sửa bài, hồ sơ nộp, dự phòng và deadline. Múi giờ làm việc là `Asia/Ho_Chi_Minh`; giữ offset gốc của deadline, kể cả AoE `-12:00`.
 
-<!-- sponsors --><a href="https://github.com/danielsada"><img src="https:&#x2F;&#x2F;github.com&#x2F;danielsada.png" width="60px" alt="User avatar: Daniel Sada" /></a><a href="https://github.com/randoneering"><img src="https:&#x2F;&#x2F;github.com&#x2F;randoneering.png" width="60px" alt="User avatar: (justin)randoneering" /></a><a href="https://github.com/barbanet"><img src="https:&#x2F;&#x2F;github.com&#x2F;barbanet.png" width="60px" alt="User avatar: Damián Culotta" /></a><a href="https://github.com/ryanilano"><img src="https:&#x2F;&#x2F;github.com&#x2F;ryanilano.png" width="60px" alt="User avatar: Ryan Ilano" /></a><a href="https://github.com/mortenbirkelund"><img src="https:&#x2F;&#x2F;github.com&#x2F;mortenbirkelund.png" width="60px" alt="User avatar: Morten Birkelund" /></a><a href="https://github.com/tiimk"><img src="https:&#x2F;&#x2F;github.com&#x2F;tiimk.png" width="60px" alt="User avatar: Tim" /></a><!-- sponsors -->
+Xem rồi nhập vào project **Writing & Communications**:
 
-## License
+```bash
+node eralab/scripts/apply-plan.mjs --file eralab/generated/actantos-evaluation.json
+node eralab/scripts/apply-plan.mjs \
+  --file eralab/generated/actantos-evaluation.json \
+  --project-id YOUR_WRITING_PROJECT_ID --apply
+```
 
-MIT License - see [LICENSE](LICENSE) for details.
+Importer dùng cùng biến môi trường như bootstrap, tạo task có ngày và bỏ qua marker đã tồn tại. Nó không ghi đè task người dùng đã sửa, gửi bài, đổi trạng thái manuscript hay tạo lịch Google Calendar tự động. Xem [WRITING_CALENDAR.md](eralab/docs/WRITING_CALENDAR.md).
 
----
+## Người phát triển bắt đầu ở đâu?
 
-<div align="center">
-  <img src="https://repobeats.axiom.co/api/embed/3e8367ec2b2350e4fc48662df33c81dac657b833.svg" alt="Repobeats analytics image" />
-</div>
+1. [Ngữ cảnh ERA Lab](eralab/docs/CONTEXT.md): dự án, nguồn và giới hạn thông tin.
+2. [Cách làm việc](eralab/docs/WORKFLOWS.md): nghiên cứu, bài báo, lịch viết, vận hành.
+3. [Brief phát triển](eralab/AGENT_BRIEF.md): ưu tiên và tiêu chí nghiệm thu.
+4. [Cấu hình](eralab/config/workspace.json): project, workflow, custom field và task mẫu.
+5. [Upstream](eralab/docs/UPSTREAM.md): snapshot nguồn và cách giảm xung đột khi nâng cấp.
 
-<p align="center">
-  Built with ❤️ by the Kaneo team and <a href="https://github.com/usekaneo/kaneo/graphs/contributors">contributors</a>
-</p>
+Để giao cho một coding agent:
+
+> Đọc AGENTS.md, eralab/AGENT_BRIEF.md và eralab/docs/CONTEXT.md. Chạy kiểm tra ERA Lab, dựng Kaneo theo DEPLOYMENT.md, rồi thực hiện ưu tiên P1 trong brief. Tái sử dụng task, workspace, auth, API và plugin SDK của Kaneo. Chứng minh bằng luồng thực tế tạo bản thảo, lên lịch viết, xem Calendar và tải lại còn dữ liệu. Giữ nguồn cho dữ kiện; báo rõ những gì đã chạy và chưa kiểm tra.
+
+## Kiểm tra
+
+```bash
+node --test eralab/scripts/*.test.mjs
+node eralab/scripts/bootstrap.mjs
+git diff --check
+```
+
+Kiểm tra ERA Lab dùng mock API theo hợp đồng source Kaneo để kiểm tra khởi tạo, chạy lại, mất phản hồi sau khi ghi, lịch/múi giờ, marker và bảo vệ cấu hình. Chúng không thay thế chạy Docker, đăng nhập, migration, upload và thao tác trình duyệt trên instance thật. Xem [VERIFICATION.md](eralab/docs/VERIFICATION.md).
+
+## Ranh giới bản khởi đầu
+
+Giao diện Docker là Kaneo có sẵn, với dữ liệu/workflow ERA Lab sau bootstrap. Repo chưa thêm dashboard liên dự án hoặc plugin giao diện ERA Lab. Calendar hiện theo từng project; lịch tổng hợp Lab, branding trong app và lịch sử nộp bài có cấu trúc nằm trong brief P1/P2. Upload cần S3/R2 hoặc storage tùy chọn. Chưa triển khai server hay gắn domain thật.

@@ -62,3 +62,8 @@ apps/web/.tanstack/
 # TypeScript incremental build state
 *.tsbuildinfo
 .vitest/
+
+# ERA Lab local credentials, backups and private writing plans
+eralab/silo.env
+eralab/backups/
+eralab/generated/
