@@ -19,9 +19,13 @@ Repo giữ mã nguồn Kaneo và bổ sung cấu hình, script, mẫu công vi�
 
 Các chương trình được đối chiếu từ [eralab.si/projects](https://eralab.si/projects) ngày **30/11/2026**. Cấu trúc workspace và việc “Mẫu:” là đề xuất, không phải báo cáo tiến độ. Chưa gán người, deadline hay lịch thực khi khởi tạo.
 
-## Triển khai trên Render
+## Triển khai ưu tiên: Oracle Server hiện có
 
-Với tài khoản Render đang có số dư, dùng [`render.yaml`](render.yaml) để chạy ứng dụng và PostgreSQL cùng một nơi. Cấu hình thử từ **13,30 USD/tháng** trước thuế/phí vượt hạn mức; RAM 512 MB chưa được kiểm chứng trên instance thật. Credit được áp dụng theo điều kiện tài khoản, không đồng nghĩa miễn phí lâu dài.
+Dùng chung VM Oracle đang chạy ScienzaOS, với Docker project riêng và giới hạn mặc định **1,5 CPU / 2 GiB RAM** cho Kaneo + PostgreSQL. Không tạo VM, database cloud hay dịch vụ Render mới. Kiểm tra RAM, dung lượng đĩa và port trước khi chạy; đề xuất domain `workspace.eralab.si` sau khi đã nghiệm thu nội bộ. Xem [hướng dẫn Oracle](eralab/docs/ORACLE.md).
+
+## Triển khai trên Render (phương án tùy chọn, trả phí)
+
+Nếu sau này chọn Render, dùng [`render.yaml`](render.yaml) để chạy ứng dụng và PostgreSQL cùng một nơi. Cấu hình thử từ **13,30 USD/tháng** trước thuế/phí vượt hạn mức; RAM 512 MB chưa được kiểm chứng trên instance thật. Credit được áp dụng theo điều kiện tài khoản, không đồng nghĩa miễn phí lâu dài.
 
 [Mở cấu hình triển khai trên Render](https://render.com/deploy?repo=https://github.com/kotobuki09/eralab-workspace) · [Hướng dẫn, chi phí và khởi tạo ERA Lab](eralab/docs/RENDER.md)
 

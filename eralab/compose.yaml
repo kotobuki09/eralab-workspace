@@ -3,6 +3,13 @@ name: eralab
 services:
   postgres:
     image: postgres:16-alpine
+    cpus: "${ERALAB_DB_CPUS:-0.5}"
+    mem_limit: "${ERALAB_DB_MEMORY:-512m}"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-eralab}
       POSTGRES_DB: ${POSTGRES_DB:-eralab}
@@ -18,12 +25,20 @@ services:
 
   kaneo:
     image: ghcr.io/usekaneo/kaneo:${KANEO_IMAGE_TAG:-2.50.0}
+    cpus: "${ERALAB_APP_CPUS:-1.0}"
+    mem_limit: "${ERALAB_APP_MEMORY:-1536m}"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
     ports:
-      - "127.0.0.1:5173:5173"
+      - "127.0.0.1:${KANEO_HOST_PORT:-5173}:5173"
     env_file:
       - .env
     environment:
       AUTH_SECRET: ${AUTH_SECRET:?Run node scripts/setup.mjs first}
+      DATABASE_POOL_MAX: "${ERALAB_DB_POOL_MAX:-5}"
       POSTGRES_HOST: postgres
       POSTGRES_PORT: "5432"
       POSTGRES_USER: ${POSTGRES_USER:-eralab}
