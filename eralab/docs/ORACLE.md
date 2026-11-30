@@ -8,6 +8,23 @@ The Compose defaults cap Kaneo at 1 CPU / 1536 MiB and PostgreSQL at 0.5 CPU / 5
 
 Kaneo documents a minimum of 2 GB RAM and 10 GB disk for self-hosting. For a shared production VM, leave additional headroom. This guide uses a conservative initial gate of at least 3 GiB available RAM and 15 GiB free space on each relevant filesystem (including Docker's storage path), before downloading images. Check inode availability too. Do not assume the old VM inventory is current. If insufficient, stop and report the measured resource bottleneck; never run system-wide prune, delete images, remove volumes, or stop ScienzaOS automatically.
 
+
+## Quick start: guarded first install
+
+On the existing Oracle VM, from the `eralab` directory of a fresh clone, run:
+
+```bash
+bash scripts/deploy-oracle.sh
+```
+
+This is a read-only preflight. It checks local Docker access, ARM64 host, Node 24+, CPU, available RAM, disk/inodes, port 15173 and absence of an existing ERA Lab project. Review the resource usage first. If the shared host has sufficient headroom, run:
+
+```bash
+bash scripts/deploy-oracle.sh --apply
+```
+
+It generates private configuration, uses only the isolated Compose project, pulls the two native ARM64 images, rechecks disk/RAM, starts the services and checks the health endpoint. It never prunes, resizes the VM, changes existing services or creates a public domain. It stops on an existing installation rather than overriding it. If configuration or a partial installation remains after a failed attempt, inspect it manually; do not delete volumes or regenerate secrets. After a successful run, skip the manual installation below and complete private first-admin setup and bootstrap via SSH forwarding. The script has not been executed on the live VM.
+
 ## 1. Read-only preflight on the existing VM
 
 Use your existing authorized SSH access. No credentials should enter Git or chat.
