@@ -15,6 +15,14 @@ Source main có thay đổi sau release; hai snapshot được ghi riêng trong 
 
 Code mới ở `eralab/`. Root README/AGENTS hướng dẫn vào ngữ cảnh Lab. Git/Docker ignore loại cấu hình riêng, backup và lịch cá nhân. `eralab-checks.yml` kiểm tra phần bổ sung. Bản khởi đầu không đổi schema, auth hay logic lõi Kaneo.
 
+## CI trên bản fork
+
+Các workflow `CI` và `Dependency graph` dùng runner GitHub `ubuntu-latest` trên repo downstream; không cần tài khoản Blacksmith của Kaneo. Các bước build ảnh kiểm thử dùng Docker Buildx chuẩn và giữ các bài kiểm tra của upstream. Kiểm tra nâng cấp dùng image stable đã công bố của `usekaneo/kaneo` làm mốc ban đầu, vì repo mới chưa có bản phát hành riêng.
+
+BrowserStack là dịch vụ tùy chọn. Khi muốn dùng, chủ repo cấu hình Actions secrets `BROWSERSTACK_USERNAME`, `BROWSERSTACK_ACCESS_KEY` và repository variable `ERALAB_ENABLE_BROWSERSTACK=true`. Khi chưa bật, job BrowserStack được bỏ qua; bật mà thiếu secret sẽ báo lỗi. Các kiểm tra không cần BrowserStack vẫn chạy.
+
+Workflow phát hành/triển khai riêng của Kaneo được giữ làm tham khảo, chưa cấu hình cho hạ tầng hoặc registry ERA Lab. Chưa chạy phát hành package, gửi thông báo hay triển khai từ các workflow này.
+
 ## Nâng cấp runtime
 
 1. Chọn release cụ thể, đọc thay đổi chính thức.
